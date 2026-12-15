@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!# Hi, I'm Deepthi Chandra 👋
+<!# Hi, I'm Deepthi 👋
 
 **Backend and Platform Engineer · Technical Lead · San Jose / Bay Area**
 
